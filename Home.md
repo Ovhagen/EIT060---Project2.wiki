@@ -1,7 +1,8 @@
 Welcome to the EIT060---Project2 wiki!
-** Client **
 
-* package Client;
+Client
+
+package Client;
 
 import java.io.BufferedReader;
 import java.io.FileInputStream;
